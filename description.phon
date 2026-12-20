@@ -1,0 +1,28 @@
+# Part-of-speech tagging model for spoken French. The plugin contains no scripts and no model: the file of the model is
+# downloaded when it is chosen in Speech > Tag transcriptions.
+{
+    "id": "french-tagger",
+    "name": "French tagger",
+    "version": "1.0",
+    "requires": "1.0",
+    "repository": "https://github.com/jeychenne/french-tagger",
+    "description": "Part-of-speech tagging model for transcriptions of spoken French, with lemmas and morphological features.",
+
+    "models": [
+        {
+            "id": "tagger-french",
+            "type": "tagging",
+            "name": "French (spoken)",
+            "description": "Parts of speech, lemmas and morphological features of Universal Dependencies. Based on CamemBERTv2, and trained on the spoken French treebanks Rhapsodie and ParisStories.",
+            "language": "fr",
+            "url": "https://github.com/jeychenne/models/releases/download/tagger-v1/tagger-fr-camembertv2-v1-f16.gguf",
+            "size": 225033760,
+            "sha256": "04b354b317f7a8d7fad6f22f38c8f9d4bb947ae34f813b554c85ed413e43b485",
+            "license": "CC BY-SA 4.0",
+            "citation": [
+                "Eychenne, J. (2026). Part-of-speech tagger for spoken French (version 1.0) [Model]. https://github.com/jeychenne/french-tagger",
+                "Antoun, W., Kulumba, F., Touchent, R., de la Clergerie, É., Sagot, B. & Seddah, D. (2024). CamemBERT 2.0: A Smarter French Language Model Aged to Perfection. arXiv:2411.08868."
+            ]
+        }
+    ]
+}
